@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Apply a default font (Inter) to the entire body */
+body {
+    font-family: 'Inter', sans-serif;
+}
